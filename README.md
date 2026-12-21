@@ -77,14 +77,31 @@ I'm a passionate **Full Stack Developer** specialising in the **MERN stack**, fo
 
 ## 💼 Experience
 
-### 🏢 Ramco Systems Limited — *Project Trainee*
-`Jul 2022 – Oct 2022`
+### 🏢 Brototype — *Full Stack Web Developer Intern* &nbsp; ![Current](https://img.shields.io/badge/Current-brightgreen?style=flat-square)
+`May 2024 – Present`
 
-- Developed SQL queries for data analysis and business reporting
+- Building **React.js** and **TypeScript** components with REST API integration
+- Collaborating with development teams on full-stack web applications
+- Working across the MERN stack delivering production-ready features
+
+---
+
+### 🏢 Ramco Systems Limited — *Analyst Programmer & SQL Developer*
+`Oct 2022 – Apr 2024`
+
+- Developed and optimised **SQL queries** for data analysis and business reporting
 - Built reporting solutions using **iReport** and **Jasper Reports**
 - Collaborated with cross-functional teams on enterprise software solutions
 - Diagnosed and resolved database performance issues
-- Assisted in backend development and system integration
+
+---
+
+### 🏢 Ramco Systems Limited — *Project Trainee*
+`Jul 2022 – Oct 2022`
+
+- Developed SQL queries for data analysis and reporting
+- Implemented reporting solutions using **iReport** and **Jasper Reports**
+- Troubleshot database issues and assisted in backend development
 
 ---
 
